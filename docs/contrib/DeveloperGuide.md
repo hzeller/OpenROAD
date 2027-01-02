@@ -587,8 +587,8 @@ list. Then wire the tool into the build and the binary:
    Python module `_<tool>_py` is initialized.
 5. In `include/ord/OpenRoad.hh`, forward declare the tool class, add a getter
    and a member pointer. In `openroad/OpenRoad.cc`, include the `Make<Tool>.h`
-   header and the tool class header (for exa: `exa/MakeExample.h` and
-   `exa/example.h`), create the object in `OpenRoad::init`, delete it in the
+   header and the tool class header (for exa: `openroad/exa/MakeExample.h` and
+   `openroad/exa/example.h`), create the object in `OpenRoad::init`, delete it in the
    destructor, and call the tool `init` function with the Tcl interpreter (for
    exa: `exa::initExample`). Add a getter to `openroad/OpenRoad.i` only when other
    swig interfaces need it (`getPdnGen` is an example). The exa swig file calls
